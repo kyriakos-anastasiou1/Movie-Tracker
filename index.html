@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" :>
+    <title>
+        MovieTracker
+    </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <button id="home-button">Home</button>
+        <button id="movie-button">Movies</button>
+        <button id="series-button">Series</button>
+        <button id="watchlist-button">Watchlist</button>
+    </nav>
+    <h1 id="title">My movie collection</h1>
+    <div id="home-screen">
+        <h2>Home</h2>
+        <p>Welcome to my Movie Tracker!</p>
+        <div id="home-container"></div>
+        <img id="popcorn" src="MovieImages/movie_popcorn.jpg">
+    </div>
+    <div id="movie-screen">
+        <div id=movieAdder>
+            <h2>Movies</h2>
+            <!-- <button>Add a Movie!</button> -->
+        </div>
+        <p>These are my watched movies</p>
+        <div id="movie-container"></div>
+    </div>
+    <div id="series-screen">
+        <h2>Series</h2>
+        <p>These are my watched series</p>
+        <div id="series-container"></div>
+    </div>
+    <div id="watchlist-screen">
+        <h2>Watchlist</h2>
+        <p>These are the movies I want to watch</p>
+        <div id="watchlist-container"></div>
+    </div>
+    <div id="movie-details-screen">
+        <div id="movie-details"></div>
+        <button id="back-button">Back</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
